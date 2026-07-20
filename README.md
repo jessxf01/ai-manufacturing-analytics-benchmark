@@ -1,16 +1,20 @@
 # AI Manufacturing Analytics Benchmark
 
-This repository compares multiple AI coding agents by asking them to develop the same Manufacturing Analytics Platform from identical requirements.
+This repository compares AI coding agents by building the same Manufacturing Analytics Platform.
 
-Agents
+## Dataset
+
+- Products
+- Production
+- Inventory
+- Sales
+- Quality
+
+## Objective
+
+Build a web-based analytics platform using the same requirements.
+
+## Agents
 
 - Claude
 - Moonlab
-
-Goals
-
-- Compare architecture
-- Compare code quality
-- Compare UI
-- Compare reasoning
-- Compare maintainability
